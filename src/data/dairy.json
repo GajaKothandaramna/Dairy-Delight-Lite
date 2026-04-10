@@ -1,0 +1,96 @@
+ {
+ "dairy":
+[
+{ 
+  "id": 1, 
+  "name": "Organic Cow Milk", 
+  "type": "Milk", 
+  "price": 52,
+  "image":"/dairyproduct/organic_cow_milk.jpg",
+  "lactoseFree": false,
+  "fatPercentage":6
+},
+{ 
+  "id": 2,
+  "name": "Lactose Free Milk",
+  "type": "Milk",
+  "price": 65, 
+  "image":"/dairyproduct/lactose_free_milk.jpg",
+  "lactoseFree": true,
+  "fatPercentage":3
+},
+{
+   "id": 3, 
+   "name": "Fresh Curd", 
+   "type": "Curd", 
+   "price": 40 ,
+   "image":"/dairyproduct/fresh_curd.jpg",
+   "fatPercentage":2
+},
+{ 
+    "id": 4, 
+    "name": "Greek Yogurt", 
+    "type": "Yogurt", 
+    "price": 70 ,
+    "image":"/dairyproduct/greek_yogurt.jpg",
+    "fatPercentage":3
+},
+{ 
+    "id": 5, 
+    "name": "Cheddar Cheese", 
+    "type": "Cheese", 
+    "price": 120 ,
+    "image":"/dairyproduct/cheddar_cheese.jpg",
+    "fatPercentage":12
+},
+{ 
+    "id": 6, 
+    "name": "Organic Toned Milk", 
+    "type": "Milk", 
+    "price": 65 ,
+    "image":"/dairyproduct/organic_toned_milk.jpg",
+    "lactoseFree": true,
+    "fatPercentage":3
+},
+{ 
+    "id": 7, 
+    "name": "Organic Curd", 
+    "type": "Curd", 
+    "price": 150,
+    "image":"/dairyproduct/organic_curd.jpg",
+    "fatPercentage":4 
+},
+{ 
+    "id": 8, 
+    "name": "Organic Butter", 
+    "type": "Butter", 
+    "price": 80,
+    "image":"/dairyproduct/organic_butter.jpg",
+    "fatPercentage":82
+},
+{ 
+    "id": 9, 
+    "name": "Organic Ghee", 
+    "type": "Ghee", 
+    "price": 850,
+    "image":"/dairyproduct/organic_ghee.jpg",
+    "fatPercentage":99 
+},
+{ 
+    "id": 10, 
+    "name": "Organic Paneer", 
+    "type": "Paneer", 
+    "price": 120 ,
+    "image":"/dairyproduct/organic_paneer.jpg",
+    "fatPercentage":20
+},
+{ 
+    "id": 11, 
+    "name": "Organic Cheese", 
+    "type": "Cheese", 
+    "price": 260,
+    "image":"/dairyproduct/organic_cheese.jpg",
+    "fatPercentage":33
+}
+]
+ }
