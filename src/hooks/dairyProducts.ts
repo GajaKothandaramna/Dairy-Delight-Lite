@@ -12,7 +12,7 @@ useEffect(() => {
         try {
         const res = await fetch(`${import.meta.env.BASE_URL}dairy.json`);
         const data = await res.json();
-        setProducts(data);
+        setProducts(data.dairy);
       } catch {
         setError("Failed to load dairy products");
       } finally {
