@@ -12,6 +12,8 @@ useEffect(() => {
         try {
         const res = await fetch(`${import.meta.env.BASE_URL}dairy.json`);
         const data = await res.json();
+        console.log("FULL DATA:", data);
+        console.log("DAIRY ARRAY:", data.dairy);
         setProducts(data.dairy);
       } catch {
         setError("Failed to load dairy products");

@@ -1,6 +1,6 @@
 
 import { useEffect,  useState } from "react"
-import axios from "axios";
+//import axios from "axios";
 
 import { SearchDairy } from "./SearchDiary";
 import { DairyCard } from "./DairyCard";
@@ -21,9 +21,13 @@ export function DairyList()
         async function getData()
         {
             try{
-                const res=await axios.get("http://localhost:3000/dairy")
-                console.log(res.data)
-                setDairys(res.data)
+                // const res=await axios.get("http://localhost:3000/dairy")
+                // console.log(res.data)
+                // setDairys(res.data)
+                const res = await fetch(`${import.meta.env.BASE_URL}dairy.json`);
+                const data = await res.json();
+                console.log(data);
+                setDairys(data.dairy);
             }
             catch(err)
             {
