@@ -18,7 +18,14 @@ const quantity = basketItem?.quantity || 0;
 return (
 <li className="dairycard" >
 
-<img className="image" src={dairy1.image} alt={dairy1.name}  width="200"  height="150"/>    
+{/* <img className="image" src={dairy1.image} alt={dairy1.name}  width="200"  height="150"/>     */}
+<img 
+  className="image" 
+  src={`${import.meta.env.BASE_URL}${dairy1.image}`} 
+  alt={dairy1.name} 
+  width="200" 
+  height="150"
+/>
 <p className="name">{dairy1.name}</p>
 <p className="type">{dairy1.type}</p>
 <p className="price">₹{dairy1.price}</p>
