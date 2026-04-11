@@ -27,7 +27,8 @@ export function DairyList()
                 const res = await fetch(`${import.meta.env.BASE_URL}dairy.json`);
                 const data = await res.json();
                 console.log(data);
-                setDairys(data.dairy);
+                //setDairys(data.dairy);
+                setDairys(Array.isArray(data) ? data : data.dairy);
             }
             catch(err)
             {
